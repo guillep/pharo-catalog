@@ -380,7 +380,7 @@
       "standard": false,
       "status": "no-index",
       "artifacts": [],
-      "last_updated": "2026-11-27T12:17:34Z",
+      "last_updated": "2026-11-28T13:52:10Z",
       "update_age": "Recent"
     },
     {
@@ -1259,7 +1259,7 @@
       "standard": false,
       "status": "no-release",
       "artifacts": [],
-      "last_updated": "2026-11-23T21:49:33Z",
+      "last_updated": "2026-11-28T11:47:08Z",
       "update_age": "Recent"
     },
     {
@@ -2111,7 +2111,7 @@
       "standard": false,
       "status": "no-index",
       "artifacts": [],
-      "last_updated": "2026-11-27T23:35:52Z",
+      "last_updated": "2026-11-29T02:49:35Z",
       "update_age": "Recent"
     },
     {
@@ -2526,7 +2526,7 @@
       "repository_url": "https://github.com/pillar-markup/Microdown",
       "project_url": "projects/pillar-markup/microdown/index.html",
       "organization": "pillar-markup",
-      "stars": 44,
+      "stars": 45,
       "categories": [
         "Language & Compiler"
       ],
@@ -2803,6 +2803,25 @@
       "status": "no-index",
       "artifacts": [],
       "last_updated": "2026-11-27T15:41:15Z",
+      "update_age": "Recent"
+    },
+    {
+      "name": "NewTools-Baseliner",
+      "description": "No description provided.",
+      "repository_url": "https://github.com/pharo-spec/NewTools-Baseliner",
+      "project_url": "https://github.com/pharo-spec/NewTools-Baseliner",
+      "organization": "pharo-spec",
+      "stars": 0,
+      "categories": [
+        "UI"
+      ],
+      "tags": [
+        "ui"
+      ],
+      "standard": false,
+      "status": "no-release",
+      "artifacts": [],
+      "last_updated": "2026-11-27T21:09:23Z",
       "update_age": "Recent"
     },
     {
@@ -3302,7 +3321,7 @@
       "standard": false,
       "status": "no-index",
       "artifacts": [],
-      "last_updated": "2026-11-27T23:23:28Z",
+      "last_updated": "2026-11-28T21:34:58Z",
       "update_age": "Recent"
     },
     {
@@ -3941,7 +3960,7 @@
       "status": "no-index",
       "artifacts": [],
       "last_updated": "2025-11-28T13:50:54Z",
-      "update_age": "This year"
+      "update_age": "Over a year"
     },
     {
       "name": "pharo-libcurl",
@@ -3987,7 +4006,7 @@
       "status": "no-index",
       "artifacts": [],
       "last_updated": "2025-11-28T13:05:52Z",
-      "update_age": "This year"
+      "update_age": "Over a year"
     },
     {
       "name": "pharo-libqrencode",
@@ -4675,7 +4694,7 @@
       "standard": false,
       "status": "no-index",
       "artifacts": [],
-      "last_updated": "2026-11-26T18:49:15Z",
+      "last_updated": "2026-11-28T21:14:16Z",
       "update_age": "Recent"
     },
     {
@@ -4772,7 +4791,7 @@
       "repository_url": "https://github.com/pharo-project/PharoBootstrap",
       "project_url": "https://github.com/pharo-project/PharoBootstrap",
       "organization": "pharo-project",
-      "stars": 13,
+      "stars": 14,
       "categories": [
         "Uncategorized"
       ],
@@ -6323,10 +6342,10 @@
       "update_age": "Over a year"
     },
     {
-      "name": "the-note-taker",
+      "name": "TheNoteTaker",
       "description": "No description provided.",
-      "repository_url": "https://github.com/pharo-contributions/the-note-taker",
-      "project_url": "https://github.com/pharo-contributions/the-note-taker",
+      "repository_url": "https://github.com/pharo-contributions/TheNoteTaker",
+      "project_url": "https://github.com/pharo-contributions/TheNoteTaker",
       "organization": "pharo-contributions",
       "stars": 1,
       "categories": [
@@ -6336,7 +6355,7 @@
       "standard": false,
       "status": "no-index",
       "artifacts": [],
-      "last_updated": "2026-11-20T10:27:27Z",
+      "last_updated": "2026-11-28T21:43:58Z",
       "update_age": "Recent"
     },
     {
