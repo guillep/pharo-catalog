@@ -749,25 +749,6 @@
       "update_age": "Over a year"
     },
     {
-      "name": "Container-AVL",
-      "description": "AVL Tree from Roassal 3",
-      "repository_url": "https://github.com/pharo-containers/Container-AVL",
-      "project_url": "https://github.com/pharo-containers/Container-AVL",
-      "organization": "pharo-containers",
-      "stars": 3,
-      "categories": [
-        "Data & Databases"
-      ],
-      "tags": [
-        "collection"
-      ],
-      "standard": false,
-      "status": "no-index",
-      "artifacts": [],
-      "last_updated": "2026-03-10T10:52:25Z",
-      "update_age": "This year"
-    },
-    {
       "name": "Containers-Array2D",
       "description": "A better Array2D implementation ",
       "repository_url": "https://github.com/pharo-containers/Containers-Array2D",
@@ -780,17 +761,42 @@
       "tags": [
         "pharo",
         "collections",
+        "data-structures",
+        "smalltalk",
         "collection"
       ],
       "standard": false,
       "status": "no-index",
       "artifacts": [],
-      "last_updated": "2026-11-22T10:44:43Z",
+      "last_updated": "2026-11-29T11:01:52Z",
+      "update_age": "Recent"
+    },
+    {
+      "name": "Containers-AVLTree",
+      "description": "AVL Tree from Roassal 3",
+      "repository_url": "https://github.com/pharo-containers/Containers-AVLTree",
+      "project_url": "https://github.com/pharo-containers/Containers-AVLTree",
+      "organization": "pharo-containers",
+      "stars": 3,
+      "categories": [
+        "Data & Databases"
+      ],
+      "tags": [
+        "collections",
+        "data-structures",
+        "pharo",
+        "smalltalk",
+        "collection"
+      ],
+      "standard": false,
+      "status": "no-index",
+      "artifacts": [],
+      "last_updated": "2026-11-29T14:50:46Z",
       "update_age": "Recent"
     },
     {
       "name": "Containers-BinaryIndexedTree",
-      "description": "No description provided.",
+      "description": "A Binary Indexed (Fenwick) Tree for O(log N) point updates and prefix-sum queries",
       "repository_url": "https://github.com/pharo-containers/Containers-BinaryIndexedTree",
       "project_url": "https://github.com/pharo-containers/Containers-BinaryIndexedTree",
       "organization": "pharo-containers",
@@ -799,13 +805,17 @@
         "Data & Databases"
       ],
       "tags": [
+        "collections",
+        "data-structures",
+        "pharo",
+        "smalltalk",
         "collection"
       ],
       "standard": false,
-      "status": "no-release",
+      "status": "no-index",
       "artifacts": [],
-      "last_updated": "2026-07-29T09:59:12Z",
-      "update_age": "This year"
+      "last_updated": "2026-11-29T11:01:56Z",
+      "update_age": "Recent"
     },
     {
       "name": "Containers-BinarySearchTree",
@@ -818,17 +828,21 @@
         "Data & Databases"
       ],
       "tags": [
+        "collections",
+        "data-structures",
+        "pharo",
+        "smalltalk",
         "collection"
       ],
       "standard": false,
-      "status": "no-release",
+      "status": "no-index",
       "artifacts": [],
-      "last_updated": "2026-03-24T13:53:22Z",
-      "update_age": "This year"
+      "last_updated": "2026-11-29T11:01:59Z",
+      "update_age": "Recent"
     },
     {
       "name": "Containers-BPlusTree",
-      "description": "No description provided.",
+      "description": "A balanced B+ Tree index with O(log N) search, insertion and deletion and fast range queries",
       "repository_url": "https://github.com/pharo-containers/Containers-BPlusTree",
       "project_url": "https://github.com/pharo-containers/Containers-BPlusTree",
       "organization": "pharo-containers",
@@ -837,13 +851,40 @@
         "Data & Databases"
       ],
       "tags": [
+        "collections",
+        "data-structures",
+        "pharo",
+        "smalltalk",
         "collection"
       ],
       "standard": false,
-      "status": "no-release",
+      "status": "no-index",
       "artifacts": [],
-      "last_updated": "2026-06-21T16:47:22Z",
-      "update_age": "This year"
+      "last_updated": "2026-11-29T11:01:54Z",
+      "update_age": "Recent"
+    },
+    {
+      "name": "Containers-BTree",
+      "description": "A BTree, a ternary search tree and tree-based sets for Pharo (originally SqueakSource BTree by Avi Bryant et al.)",
+      "repository_url": "https://github.com/pharo-containers/Containers-BTree",
+      "project_url": "https://github.com/pharo-containers/Containers-BTree",
+      "organization": "pharo-containers",
+      "stars": 0,
+      "categories": [
+        "Data & Databases"
+      ],
+      "tags": [
+        "collections",
+        "data-structures",
+        "pharo",
+        "smalltalk",
+        "collection"
+      ],
+      "standard": false,
+      "status": "no-index",
+      "artifacts": [],
+      "last_updated": "2026-11-29T15:18:58Z",
+      "update_age": "Recent"
     },
     {
       "name": "Containers-Buffer",
@@ -856,13 +897,17 @@
         "Data & Databases"
       ],
       "tags": [
+        "collections",
+        "data-structures",
+        "pharo",
+        "smalltalk",
         "collection"
       ],
       "standard": false,
-      "status": "no-release",
+      "status": "no-index",
       "artifacts": [],
-      "last_updated": "2025-07-29T03:13:39Z",
-      "update_age": "Over a year"
+      "last_updated": "2026-11-29T11:02:01Z",
+      "update_age": "Recent"
     },
     {
       "name": "Containers-ChainedDictionary",
@@ -875,13 +920,17 @@
         "Data & Databases"
       ],
       "tags": [
+        "collections",
+        "data-structures",
+        "pharo",
+        "smalltalk",
         "collection"
       ],
       "standard": false,
-      "status": "no-release",
+      "status": "no-index",
       "artifacts": [],
-      "last_updated": "2023-04-05T11:26:07Z",
-      "update_age": "Over a year"
+      "last_updated": "2026-11-29T11:02:03Z",
+      "update_age": "Recent"
     },
     {
       "name": "Containers-Deque",
@@ -894,17 +943,21 @@
         "Data & Databases"
       ],
       "tags": [
+        "collections",
+        "data-structures",
+        "pharo",
+        "smalltalk",
         "collection"
       ],
       "standard": false,
-      "status": "no-release",
+      "status": "no-index",
       "artifacts": [],
-      "last_updated": "2025-09-25T12:28:17Z",
-      "update_age": "Over a year"
+      "last_updated": "2026-11-29T11:02:05Z",
+      "update_age": "Recent"
     },
     {
       "name": "Containers-HashTable",
-      "description": "an hashtable from moose",
+      "description": "Hash tables, sets and bags using chaining for collision resolution, faster for big collections (from Moose)",
       "repository_url": "https://github.com/pharo-containers/Containers-HashTable",
       "project_url": "https://github.com/pharo-containers/Containers-HashTable",
       "organization": "pharo-containers",
@@ -915,17 +968,20 @@
       "tags": [
         "pharo",
         "datastructure",
+        "collections",
+        "data-structures",
+        "smalltalk",
         "collection"
       ],
       "standard": false,
-      "status": "no-release",
+      "status": "no-index",
       "artifacts": [],
-      "last_updated": "2025-04-16T08:25:54Z",
-      "update_age": "Over a year"
+      "last_updated": "2026-11-29T15:03:22Z",
+      "update_age": "Recent"
     },
     {
       "name": "Containers-KDTree",
-      "description": "No description provided.",
+      "description": "K-d trees for nearest-neighbour search in k-dimensional spaces: a dynamic tree and a balanced tree imported from PolyMath",
       "repository_url": "https://github.com/pharo-containers/Containers-KDTree",
       "project_url": "https://github.com/pharo-containers/Containers-KDTree",
       "organization": "pharo-containers",
@@ -934,13 +990,17 @@
         "Data & Databases"
       ],
       "tags": [
+        "collections",
+        "data-structures",
+        "pharo",
+        "smalltalk",
         "collection"
       ],
       "standard": false,
-      "status": "no-release",
+      "status": "no-index",
       "artifacts": [],
-      "last_updated": "2026-07-19T14:42:06Z",
-      "update_age": "This year"
+      "last_updated": "2026-11-29T16:50:32Z",
+      "update_age": "Recent"
     },
     {
       "name": "Containers-KeyedTree",
@@ -955,13 +1015,15 @@
       "tags": [
         "pharo",
         "collections",
+        "data-structures",
+        "smalltalk",
         "collection"
       ],
       "standard": false,
-      "status": "no-release",
+      "status": "no-index",
       "artifacts": [],
-      "last_updated": "2026-03-20T17:00:05Z",
-      "update_age": "This year"
+      "last_updated": "2026-11-29T11:02:07Z",
+      "update_age": "Recent"
     },
     {
       "name": "Containers-OrderedSet",
@@ -978,12 +1040,14 @@
         "collection",
         "containers",
         "data-structures",
-        "set"
+        "set",
+        "collections",
+        "smalltalk"
       ],
       "standard": false,
       "status": "no-index",
       "artifacts": [],
-      "last_updated": "2026-11-22T10:52:57Z",
+      "last_updated": "2026-11-29T11:02:12Z",
       "update_age": "Recent"
     },
     {
@@ -998,17 +1062,20 @@
       ],
       "tags": [
         "pharo",
+        "collections",
+        "data-structures",
+        "smalltalk",
         "collection"
       ],
       "standard": false,
-      "status": "no-release",
+      "status": "no-index",
       "artifacts": [],
-      "last_updated": "2021-01-01T16:24:42Z",
-      "update_age": "Over a year"
+      "last_updated": "2026-11-29T11:08:46Z",
+      "update_age": "Recent"
     },
     {
       "name": "Containers-PersistentArray",
-      "description": "No description provided.",
+      "description": "A purely functional persistent array with O(log N) updates and structural sharing",
       "repository_url": "https://github.com/pharo-containers/Containers-PersistentArray",
       "project_url": "https://github.com/pharo-containers/Containers-PersistentArray",
       "organization": "pharo-containers",
@@ -1017,13 +1084,17 @@
         "Data & Databases"
       ],
       "tags": [
+        "collections",
+        "data-structures",
+        "pharo",
+        "smalltalk",
         "collection"
       ],
       "standard": false,
-      "status": "no-release",
+      "status": "no-index",
       "artifacts": [],
-      "last_updated": "2026-06-02T06:53:21Z",
-      "update_age": "This year"
+      "last_updated": "2026-11-29T11:02:14Z",
+      "update_age": "Recent"
     },
     {
       "name": "Containers-PersistentQueue",
@@ -1041,12 +1112,12 @@
       "standard": false,
       "status": "no-release",
       "artifacts": [],
-      "last_updated": "2026-07-06T19:06:37Z",
-      "update_age": "This year"
+      "last_updated": "2026-11-29T16:20:55Z",
+      "update_age": "Recent"
     },
     {
       "name": "Containers-PriorityQueue",
-      "description": "No description provided.",
+      "description": "A binary min-heap priority queue with O(log N) insertion and extraction and pre-allocated capacity",
       "repository_url": "https://github.com/pharo-containers/Containers-PriorityQueue",
       "project_url": "https://github.com/pharo-containers/Containers-PriorityQueue",
       "organization": "pharo-containers",
@@ -1055,17 +1126,21 @@
         "Data & Databases"
       ],
       "tags": [
+        "collections",
+        "data-structures",
+        "pharo",
+        "smalltalk",
         "collection"
       ],
       "standard": false,
-      "status": "no-release",
+      "status": "no-index",
       "artifacts": [],
-      "last_updated": "2026-07-29T09:59:53Z",
-      "update_age": "This year"
+      "last_updated": "2026-11-29T14:50:35Z",
+      "update_age": "Recent"
     },
     {
       "name": "Containers-Queue",
-      "description": "No description provided.",
+      "description": "A circular-array FIFO queue with dynamic capacity",
       "repository_url": "https://github.com/pharo-containers/Containers-Queue",
       "project_url": "https://github.com/pharo-containers/Containers-Queue",
       "organization": "pharo-containers",
@@ -1076,13 +1151,15 @@
       "tags": [
         "pharo",
         "collections",
+        "data-structures",
+        "smalltalk",
         "collection"
       ],
       "standard": false,
-      "status": "no-release",
+      "status": "no-index",
       "artifacts": [],
-      "last_updated": "2026-03-23T15:28:38Z",
-      "update_age": "This year"
+      "last_updated": "2026-11-29T11:02:16Z",
+      "update_age": "Recent"
     },
     {
       "name": "Containers-RedBlackTree",
@@ -1095,13 +1172,17 @@
         "Data & Databases"
       ],
       "tags": [
+        "collections",
+        "data-structures",
+        "pharo",
+        "smalltalk",
         "collection"
       ],
       "standard": false,
-      "status": "no-release",
+      "status": "no-index",
       "artifacts": [],
-      "last_updated": "2025-08-19T08:36:33Z",
-      "update_age": "Over a year"
+      "last_updated": "2026-11-29T11:02:18Z",
+      "update_age": "Recent"
     },
     {
       "name": "Containers-RunArray",
@@ -1114,13 +1195,17 @@
         "Data & Databases"
       ],
       "tags": [
+        "collections",
+        "data-structures",
+        "pharo",
+        "smalltalk",
         "collection"
       ],
       "standard": false,
-      "status": "no-release",
+      "status": "no-index",
       "artifacts": [],
-      "last_updated": "2021-01-01T20:50:10Z",
-      "update_age": "Over a year"
+      "last_updated": "2026-11-29T13:24:06Z",
+      "update_age": "Recent"
     },
     {
       "name": "Containers-SmallOrderedSet",
@@ -1133,13 +1218,17 @@
         "Data & Databases"
       ],
       "tags": [
+        "collections",
+        "data-structures",
+        "pharo",
+        "smalltalk",
         "collection"
       ],
       "standard": false,
-      "status": "no-release",
+      "status": "no-index",
       "artifacts": [],
-      "last_updated": "2025-03-06T20:07:12Z",
-      "update_age": "Over a year"
+      "last_updated": "2026-11-29T11:02:22Z",
+      "update_age": "Recent"
     },
     {
       "name": "Containers-Stack",
@@ -1156,13 +1245,16 @@
         "containers",
         "pharo",
         "datastructures",
-        "stack"
+        "stack",
+        "collections",
+        "data-structures",
+        "smalltalk"
       ],
       "standard": false,
       "status": "no-index",
       "artifacts": [],
-      "last_updated": "2026-10-22T08:51:44Z",
-      "update_age": "3 months"
+      "last_updated": "2026-11-29T11:02:24Z",
+      "update_age": "Recent"
     },
     {
       "name": "Containers-Treap",
@@ -1180,8 +1272,8 @@
       "standard": false,
       "status": "no-release",
       "artifacts": [],
-      "last_updated": "2026-07-19T14:44:44Z",
-      "update_age": "This year"
+      "last_updated": "2026-11-29T16:20:24Z",
+      "update_age": "Recent"
     },
     {
       "name": "Containers-Trie",
@@ -1195,13 +1287,16 @@
       ],
       "tags": [
         "pharo",
+        "collections",
+        "data-structures",
+        "smalltalk",
         "collection"
       ],
       "standard": false,
       "status": "no-index",
       "artifacts": [],
-      "last_updated": "2026-10-22T08:58:27Z",
-      "update_age": "3 months"
+      "last_updated": "2026-11-29T10:52:08Z",
+      "update_age": "Recent"
     },
     {
       "name": "Containers-UniqueOrdered",
@@ -1216,12 +1311,14 @@
       "tags": [
         "pharo",
         "collections",
+        "data-structures",
+        "smalltalk",
         "collection"
       ],
       "standard": false,
       "status": "no-index",
       "artifacts": [],
-      "last_updated": "2026-11-22T10:53:45Z",
+      "last_updated": "2026-11-29T11:02:26Z",
       "update_age": "Recent"
     },
     {
@@ -1259,7 +1356,7 @@
       "standard": false,
       "status": "no-release",
       "artifacts": [],
-      "last_updated": "2026-11-28T11:47:08Z",
+      "last_updated": "2026-11-29T21:31:52Z",
       "update_age": "Recent"
     },
     {
@@ -2098,7 +2195,7 @@
       "repository_url": "https://github.com/pharo-vcs/iceberg",
       "project_url": "https://github.com/pharo-vcs/iceberg",
       "organization": "pharo-vcs",
-      "stars": 141,
+      "stars": 142,
       "categories": [
         "Source Code & Version Control"
       ],
@@ -2111,7 +2208,7 @@
       "standard": false,
       "status": "no-index",
       "artifacts": [],
-      "last_updated": "2026-11-29T02:49:35Z",
+      "last_updated": "2026-11-30T02:18:39Z",
       "update_age": "Recent"
     },
     {
@@ -2802,7 +2899,7 @@
       "standard": false,
       "status": "no-index",
       "artifacts": [],
-      "last_updated": "2026-11-27T15:41:15Z",
+      "last_updated": "2026-11-30T01:05:40Z",
       "update_age": "Recent"
     },
     {
@@ -2821,7 +2918,7 @@
       "standard": false,
       "status": "no-release",
       "artifacts": [],
-      "last_updated": "2026-11-27T21:09:23Z",
+      "last_updated": "2026-11-29T20:02:18Z",
       "update_age": "Recent"
     },
     {
@@ -3304,7 +3401,7 @@
       "repository_url": "https://github.com/pharo-project/pharo",
       "project_url": "https://github.com/pharo-project/pharo",
       "organization": "pharo-project",
-      "stars": 1517,
+      "stars": 1518,
       "categories": [
         "Uncategorized"
       ],
@@ -3321,7 +3418,7 @@
       "standard": false,
       "status": "no-index",
       "artifacts": [],
-      "last_updated": "2026-11-28T21:34:58Z",
+      "last_updated": "2026-11-30T01:52:33Z",
       "update_age": "Recent"
     },
     {
@@ -5478,7 +5575,7 @@
       "repository_url": "https://github.com/SeasideSt/Seaside",
       "project_url": "https://github.com/SeasideSt/Seaside",
       "organization": "SeasideSt",
-      "stars": 568,
+      "stars": 567,
       "categories": [
         "Web"
       ],
@@ -5692,7 +5789,7 @@
       "standard": false,
       "status": "no-index",
       "artifacts": [],
-      "last_updated": "2026-11-27T23:18:00Z",
+      "last_updated": "2026-11-30T01:47:49Z",
       "update_age": "Recent"
     },
     {
@@ -6355,7 +6452,7 @@
       "standard": false,
       "status": "no-index",
       "artifacts": [],
-      "last_updated": "2026-11-28T21:43:58Z",
+      "last_updated": "2026-11-29T10:13:09Z",
       "update_age": "Recent"
     },
     {
