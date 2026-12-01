@@ -791,7 +791,7 @@
       "standard": false,
       "status": "no-index",
       "artifacts": [],
-      "last_updated": "2026-11-29T14:50:46Z",
+      "last_updated": "2026-11-30T14:40:36Z",
       "update_age": "Recent"
     },
     {
@@ -976,7 +976,7 @@
       "standard": false,
       "status": "no-index",
       "artifacts": [],
-      "last_updated": "2026-11-29T15:03:22Z",
+      "last_updated": "2026-11-30T17:02:53Z",
       "update_age": "Recent"
     },
     {
@@ -1356,7 +1356,7 @@
       "standard": false,
       "status": "no-release",
       "artifacts": [],
-      "last_updated": "2026-11-29T21:31:52Z",
+      "last_updated": "2026-11-30T20:12:05Z",
       "update_age": "Recent"
     },
     {
@@ -2208,7 +2208,7 @@
       "standard": false,
       "status": "no-index",
       "artifacts": [],
-      "last_updated": "2026-11-30T02:18:39Z",
+      "last_updated": "2026-11-30T18:57:23Z",
       "update_age": "Recent"
     },
     {
@@ -2428,6 +2428,25 @@
       "update_age": "Over a year"
     },
     {
+      "name": "Laymina",
+      "description": "A layout library for Pharo",
+      "repository_url": "https://github.com/pharo-graphics/Laymina",
+      "project_url": "https://github.com/pharo-graphics/Laymina",
+      "organization": "pharo-graphics",
+      "stars": 0,
+      "categories": [
+        "Graphics & Visualization"
+      ],
+      "tags": [
+        "graphics"
+      ],
+      "standard": false,
+      "status": "no-index",
+      "artifacts": [],
+      "last_updated": "2026-11-30T20:52:21Z",
+      "update_age": "Recent"
+    },
+    {
       "name": "LDAP",
       "description": "an LDAP implementation",
       "repository_url": "https://github.com/pharo-contributions/LDAP",
@@ -2578,7 +2597,7 @@
       "repository_url": "https://github.com/pharo-contributions/MethodProxies",
       "project_url": "https://github.com/pharo-contributions/MethodProxies",
       "organization": "pharo-contributions",
-      "stars": 9,
+      "stars": 10,
       "categories": [
         "Uncategorized"
       ],
@@ -2588,8 +2607,8 @@
       "standard": false,
       "status": "no-index",
       "artifacts": [],
-      "last_updated": "2026-05-18T20:25:12Z",
-      "update_age": "This year"
+      "last_updated": "2026-11-30T16:41:17Z",
+      "update_age": "Recent"
     },
     {
       "name": "metrics",
@@ -2918,7 +2937,7 @@
       "standard": false,
       "status": "no-release",
       "artifacts": [],
-      "last_updated": "2026-11-29T20:02:18Z",
+      "last_updated": "2026-12-01T08:40:13Z",
       "update_age": "Recent"
     },
     {
@@ -3418,7 +3437,7 @@
       "standard": false,
       "status": "no-index",
       "artifacts": [],
-      "last_updated": "2026-11-30T01:52:33Z",
+      "last_updated": "2026-11-30T18:14:19Z",
       "update_age": "Recent"
     },
     {
@@ -3722,7 +3741,7 @@
       "status": "no-release",
       "artifacts": [],
       "last_updated": "2026-09-01T08:41:14Z",
-      "update_age": "3 months"
+      "update_age": "This year"
     },
     {
       "name": "pharo-cloud",
@@ -4033,7 +4052,7 @@
       "standard": false,
       "status": "no-index",
       "artifacts": [],
-      "last_updated": "2026-11-27T13:20:39Z",
+      "last_updated": "2026-12-01T08:58:43Z",
       "update_age": "Recent"
     },
     {
@@ -4627,7 +4646,7 @@
       "status": "no-release",
       "artifacts": [],
       "last_updated": "2026-09-01T20:06:14Z",
-      "update_age": "3 months"
+      "update_age": "This year"
     },
     {
       "name": "Pharo-SQLite3",
@@ -4791,7 +4810,7 @@
       "standard": false,
       "status": "no-index",
       "artifacts": [],
-      "last_updated": "2026-11-28T21:14:16Z",
+      "last_updated": "2026-12-01T11:27:59Z",
       "update_age": "Recent"
     },
     {
@@ -5048,7 +5067,7 @@
       "standard": false,
       "status": "no-release",
       "artifacts": [],
-      "last_updated": "2026-11-27T11:21:48Z",
+      "last_updated": "2026-11-30T08:43:52Z",
       "update_age": "Recent"
     },
     {
@@ -5575,7 +5594,7 @@
       "repository_url": "https://github.com/SeasideSt/Seaside",
       "project_url": "https://github.com/SeasideSt/Seaside",
       "organization": "SeasideSt",
-      "stars": 567,
+      "stars": 568,
       "categories": [
         "Web"
       ],
@@ -5789,7 +5808,7 @@
       "standard": false,
       "status": "no-index",
       "artifacts": [],
-      "last_updated": "2026-11-30T01:47:49Z",
+      "last_updated": "2026-11-30T17:40:42Z",
       "update_age": "Recent"
     },
     {
@@ -6566,7 +6585,7 @@
       "standard": false,
       "status": "no-index",
       "artifacts": [],
-      "last_updated": "2026-11-09T13:54:33Z",
+      "last_updated": "2026-11-30T15:40:47Z",
       "update_age": "Recent"
     },
     {
