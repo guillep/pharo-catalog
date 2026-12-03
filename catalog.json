@@ -1972,8 +1972,8 @@
       "standard": false,
       "status": "no-index",
       "artifacts": [],
-      "last_updated": "2026-04-16T12:33:29Z",
-      "update_age": "This year"
+      "last_updated": "2026-12-03T13:14:48Z",
+      "update_age": "Recent"
     },
     {
       "name": "Grease",
@@ -2443,7 +2443,7 @@
       "standard": false,
       "status": "no-index",
       "artifacts": [],
-      "last_updated": "2026-12-02T10:49:45Z",
+      "last_updated": "2026-12-03T20:44:51Z",
       "update_age": "Recent"
     },
     {
@@ -2656,7 +2656,7 @@
       "standard": true,
       "status": "standard",
       "artifacts": [],
-      "last_updated": "2026-11-21T19:32:20Z",
+      "last_updated": "2026-12-03T20:45:34Z",
       "update_age": "Recent"
     },
     {
@@ -2918,7 +2918,7 @@
       "standard": false,
       "status": "no-index",
       "artifacts": [],
-      "last_updated": "2026-12-02T10:07:59Z",
+      "last_updated": "2026-12-03T16:31:42Z",
       "update_age": "Recent"
     },
     {
@@ -2937,7 +2937,7 @@
       "standard": false,
       "status": "no-release",
       "artifacts": [],
-      "last_updated": "2026-12-02T16:25:18Z",
+      "last_updated": "2026-12-02T20:42:24Z",
       "update_age": "Recent"
     },
     {
@@ -3420,7 +3420,7 @@
       "repository_url": "https://github.com/pharo-project/pharo",
       "project_url": "https://github.com/pharo-project/pharo",
       "organization": "pharo-project",
-      "stars": 1518,
+      "stars": 1517,
       "categories": [
         "Uncategorized"
       ],
@@ -3437,7 +3437,7 @@
       "standard": false,
       "status": "no-index",
       "artifacts": [],
-      "last_updated": "2026-12-02T18:01:35Z",
+      "last_updated": "2026-12-03T16:04:53Z",
       "update_age": "Recent"
     },
     {
@@ -4052,7 +4052,7 @@
       "standard": false,
       "status": "no-index",
       "artifacts": [],
-      "last_updated": "2026-12-02T11:56:00Z",
+      "last_updated": "2026-12-02T14:47:30Z",
       "update_age": "Recent"
     },
     {
@@ -4799,7 +4799,7 @@
       "repository_url": "https://github.com/pharo-project/pharo-vm",
       "project_url": "https://github.com/pharo-project/pharo-vm",
       "organization": "pharo-project",
-      "stars": 146,
+      "stars": 145,
       "categories": [
         "Language & Compiler"
       ],
@@ -4810,7 +4810,7 @@
       "standard": false,
       "status": "no-index",
       "artifacts": [],
-      "last_updated": "2026-12-01T13:19:09Z",
+      "last_updated": "2026-12-03T19:02:19Z",
       "update_age": "Recent"
     },
     {
@@ -4844,7 +4844,7 @@
       "standard": false,
       "status": "no-release",
       "artifacts": [],
-      "last_updated": "2026-12-02T08:16:10Z",
+      "last_updated": "2026-12-03T20:45:39Z",
       "update_age": "Recent"
     },
     {
@@ -5163,7 +5163,7 @@
       "standard": false,
       "status": "no-index",
       "artifacts": [],
-      "last_updated": "2026-11-21T20:07:06Z",
+      "last_updated": "2026-12-03T20:45:38Z",
       "update_age": "Recent"
     },
     {
@@ -5306,7 +5306,7 @@
       "standard": false,
       "status": "no-release",
       "artifacts": [],
-      "last_updated": "2026-12-01T20:07:08Z",
+      "last_updated": "2026-12-03T17:52:43Z",
       "update_age": "Recent"
     },
     {
@@ -5808,7 +5808,7 @@
       "standard": false,
       "status": "no-index",
       "artifacts": [],
-      "last_updated": "2026-12-02T16:48:27Z",
+      "last_updated": "2026-12-03T08:49:16Z",
       "update_age": "Recent"
     },
     {
@@ -5911,7 +5911,7 @@
       "standard": false,
       "status": "no-index",
       "artifacts": [],
-      "last_updated": "2026-12-01T16:48:52Z",
+      "last_updated": "2026-12-03T11:59:38Z",
       "update_age": "Recent"
     },
     {
