@@ -2140,7 +2140,7 @@
       "standard": false,
       "status": "no-index",
       "artifacts": [],
-      "last_updated": "2026-11-16T18:12:57Z",
+      "last_updated": "2026-12-03T22:57:14Z",
       "update_age": "Recent"
     },
     {
@@ -2322,10 +2322,10 @@
       ],
       "tags": [],
       "standard": false,
-      "status": "no-release",
+      "status": "no-index",
       "artifacts": [],
-      "last_updated": "2024-07-05T10:11:51Z",
-      "update_age": "Over a year"
+      "last_updated": "2026-12-04T09:59:21Z",
+      "update_age": "Recent"
     },
     {
       "name": "JNIPort",
@@ -2443,7 +2443,7 @@
       "standard": false,
       "status": "no-index",
       "artifacts": [],
-      "last_updated": "2026-12-03T20:44:51Z",
+      "last_updated": "2026-12-04T08:46:20Z",
       "update_age": "Recent"
     },
     {
@@ -2656,7 +2656,7 @@
       "standard": true,
       "status": "standard",
       "artifacts": [],
-      "last_updated": "2026-12-03T20:45:34Z",
+      "last_updated": "2026-12-04T08:20:41Z",
       "update_age": "Recent"
     },
     {
@@ -3420,7 +3420,7 @@
       "repository_url": "https://github.com/pharo-project/pharo",
       "project_url": "https://github.com/pharo-project/pharo",
       "organization": "pharo-project",
-      "stars": 1517,
+      "stars": 1519,
       "categories": [
         "Uncategorized"
       ],
@@ -3437,7 +3437,7 @@
       "standard": false,
       "status": "no-index",
       "artifacts": [],
-      "last_updated": "2026-12-03T16:04:53Z",
+      "last_updated": "2026-12-04T10:13:03Z",
       "update_age": "Recent"
     },
     {
@@ -4052,7 +4052,7 @@
       "standard": false,
       "status": "no-index",
       "artifacts": [],
-      "last_updated": "2026-12-02T14:47:30Z",
+      "last_updated": "2026-12-04T10:51:40Z",
       "update_age": "Recent"
     },
     {
@@ -5163,7 +5163,7 @@
       "standard": false,
       "status": "no-index",
       "artifacts": [],
-      "last_updated": "2026-12-03T20:45:38Z",
+      "last_updated": "2026-12-04T07:35:42Z",
       "update_age": "Recent"
     },
     {
@@ -5900,7 +5900,7 @@
       "repository_url": "https://github.com/pharo-graphics/Spec-Toplo",
       "project_url": "https://github.com/pharo-graphics/Spec-Toplo",
       "organization": "pharo-graphics",
-      "stars": 6,
+      "stars": 7,
       "categories": [
         "Graphics & Visualization"
       ],
