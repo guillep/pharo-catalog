@@ -437,7 +437,7 @@
       "standard": false,
       "status": "no-index",
       "artifacts": [],
-      "last_updated": "2026-11-27T22:35:19Z",
+      "last_updated": "2026-12-05T20:31:47Z",
       "update_age": "Recent"
     },
     {
@@ -1182,6 +1182,25 @@
       "status": "no-index",
       "artifacts": [],
       "last_updated": "2026-11-29T11:02:18Z",
+      "update_age": "Recent"
+    },
+    {
+      "name": "Containers-RTree",
+      "description": "No description provided.",
+      "repository_url": "https://github.com/pharo-containers/Containers-RTree",
+      "project_url": "https://github.com/pharo-containers/Containers-RTree",
+      "organization": "pharo-containers",
+      "stars": 0,
+      "categories": [
+        "Data & Databases"
+      ],
+      "tags": [
+        "collection"
+      ],
+      "standard": false,
+      "status": "no-release",
+      "artifacts": [],
+      "last_updated": "2026-12-05T08:07:53Z",
       "update_age": "Recent"
     },
     {
@@ -2208,7 +2227,7 @@
       "standard": false,
       "status": "no-index",
       "artifacts": [],
-      "last_updated": "2026-12-04T16:13:47Z",
+      "last_updated": "2026-12-05T23:33:11Z",
       "update_age": "Recent"
     },
     {
@@ -2443,7 +2462,7 @@
       "standard": false,
       "status": "no-index",
       "artifacts": [],
-      "last_updated": "2026-12-04T21:14:53Z",
+      "last_updated": "2026-12-05T17:42:00Z",
       "update_age": "Recent"
     },
     {
@@ -3437,7 +3456,7 @@
       "standard": false,
       "status": "no-index",
       "artifacts": [],
-      "last_updated": "2026-12-04T19:20:23Z",
+      "last_updated": "2026-12-05T18:08:24Z",
       "update_age": "Recent"
     },
     {
@@ -4799,7 +4818,7 @@
       "repository_url": "https://github.com/pharo-project/pharo-vm",
       "project_url": "https://github.com/pharo-project/pharo-vm",
       "organization": "pharo-project",
-      "stars": 145,
+      "stars": 146,
       "categories": [
         "Language & Compiler"
       ],
