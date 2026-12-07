@@ -1375,7 +1375,7 @@
       "standard": false,
       "status": "no-release",
       "artifacts": [],
-      "last_updated": "2026-12-02T13:58:20Z",
+      "last_updated": "2026-12-06T10:02:56Z",
       "update_age": "Recent"
     },
     {
@@ -2659,7 +2659,7 @@
       "name": "Microdown",
       "description": "Microdown is a cleaned and simpler markdown but with more powerful features such as extensions.",
       "repository_url": "https://github.com/pillar-markup/Microdown",
-      "project_url": "projects/pillar-markup/microdown/index.html",
+      "project_url": "https://github.com/pillar-markup/Microdown",
       "organization": "pillar-markup",
       "stars": 45,
       "categories": [
@@ -2672,10 +2672,10 @@
         "document",
         "utilities"
       ],
-      "standard": true,
-      "status": "standard",
+      "standard": false,
+      "status": "no-index",
       "artifacts": [],
-      "last_updated": "2026-12-04T08:20:41Z",
+      "last_updated": "2026-12-06T13:44:02Z",
       "update_age": "Recent"
     },
     {
@@ -2937,7 +2937,7 @@
       "standard": false,
       "status": "no-index",
       "artifacts": [],
-      "last_updated": "2026-12-03T16:31:42Z",
+      "last_updated": "2026-12-06T17:44:15Z",
       "update_age": "Recent"
     },
     {
@@ -2956,7 +2956,7 @@
       "standard": false,
       "status": "no-release",
       "artifacts": [],
-      "last_updated": "2026-12-02T20:42:24Z",
+      "last_updated": "2026-12-06T12:04:29Z",
       "update_age": "Recent"
     },
     {
@@ -3439,7 +3439,7 @@
       "repository_url": "https://github.com/pharo-project/pharo",
       "project_url": "https://github.com/pharo-project/pharo",
       "organization": "pharo-project",
-      "stars": 1520,
+      "stars": 1522,
       "categories": [
         "Uncategorized"
       ],
@@ -3456,7 +3456,7 @@
       "standard": false,
       "status": "no-index",
       "artifacts": [],
-      "last_updated": "2026-12-05T18:08:24Z",
+      "last_updated": "2026-12-06T13:35:04Z",
       "update_age": "Recent"
     },
     {
@@ -5182,7 +5182,7 @@
       "standard": false,
       "status": "no-index",
       "artifacts": [],
-      "last_updated": "2026-12-04T07:35:42Z",
+      "last_updated": "2026-12-06T16:41:01Z",
       "update_age": "Recent"
     },
     {
@@ -5312,7 +5312,7 @@
       "repository_url": "https://github.com/pharo-pulsar/pulsar",
       "project_url": "https://github.com/pharo-pulsar/pulsar",
       "organization": "pharo-pulsar",
-      "stars": 10,
+      "stars": 11,
       "categories": [
         "Development Environment"
       ],
@@ -6037,7 +6037,7 @@
       "status": "no-index",
       "artifacts": [],
       "last_updated": "2026-11-07T00:27:09Z",
-      "update_age": "Recent"
+      "update_age": "3 months"
     },
     {
       "name": "support-vector-machines",
@@ -6490,7 +6490,7 @@
       "standard": false,
       "status": "no-index",
       "artifacts": [],
-      "last_updated": "2026-11-29T10:13:09Z",
+      "last_updated": "2026-12-06T21:47:07Z",
       "update_age": "Recent"
     },
     {
