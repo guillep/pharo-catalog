@@ -437,7 +437,7 @@
       "standard": false,
       "status": "no-index",
       "artifacts": [],
-      "last_updated": "2026-12-05T20:31:47Z",
+      "last_updated": "2026-12-08T10:04:20Z",
       "update_age": "Recent"
     },
     {
@@ -1375,7 +1375,7 @@
       "standard": false,
       "status": "no-release",
       "artifacts": [],
-      "last_updated": "2026-12-07T10:40:43Z",
+      "last_updated": "2026-12-08T15:20:31Z",
       "update_age": "Recent"
     },
     {
@@ -2076,8 +2076,8 @@
       "standard": false,
       "status": "no-index",
       "artifacts": [],
-      "last_updated": "2026-09-14T16:15:45Z",
-      "update_age": "3 months"
+      "last_updated": "2026-12-08T21:39:17Z",
+      "update_age": "Recent"
     },
     {
       "name": "Gtk3",
@@ -2462,7 +2462,7 @@
       "standard": false,
       "status": "no-index",
       "artifacts": [],
-      "last_updated": "2026-12-05T17:42:00Z",
+      "last_updated": "2026-12-08T15:52:43Z",
       "update_age": "Recent"
     },
     {
@@ -2937,7 +2937,7 @@
       "standard": false,
       "status": "no-index",
       "artifacts": [],
-      "last_updated": "2026-12-07T15:22:10Z",
+      "last_updated": "2026-12-08T16:23:47Z",
       "update_age": "Recent"
     },
     {
@@ -2956,7 +2956,7 @@
       "standard": false,
       "status": "no-release",
       "artifacts": [],
-      "last_updated": "2026-12-06T12:04:29Z",
+      "last_updated": "2026-12-08T21:04:29Z",
       "update_age": "Recent"
     },
     {
@@ -3456,7 +3456,7 @@
       "standard": false,
       "status": "no-index",
       "artifacts": [],
-      "last_updated": "2026-12-08T07:46:35Z",
+      "last_updated": "2026-12-08T17:32:25Z",
       "update_age": "Recent"
     },
     {
@@ -4071,7 +4071,7 @@
       "standard": false,
       "status": "no-index",
       "artifacts": [],
-      "last_updated": "2026-12-04T16:06:25Z",
+      "last_updated": "2026-12-08T17:36:45Z",
       "update_age": "Recent"
     },
     {
@@ -4829,7 +4829,7 @@
       "standard": false,
       "status": "no-index",
       "artifacts": [],
-      "last_updated": "2026-12-03T19:02:19Z",
+      "last_updated": "2026-12-08T09:18:28Z",
       "update_age": "Recent"
     },
     {
@@ -4863,7 +4863,7 @@
       "standard": false,
       "status": "no-release",
       "artifacts": [],
-      "last_updated": "2026-12-04T13:42:39Z",
+      "last_updated": "2026-12-08T16:28:04Z",
       "update_age": "Recent"
     },
     {
@@ -5069,7 +5069,7 @@
       "standard": false,
       "status": "no-index",
       "artifacts": [],
-      "last_updated": "2026-11-28T00:21:12Z",
+      "last_updated": "2026-12-08T21:09:08Z",
       "update_age": "Recent"
     },
     {
@@ -5827,7 +5827,7 @@
       "standard": false,
       "status": "no-index",
       "artifacts": [],
-      "last_updated": "2026-12-07T15:12:42Z",
+      "last_updated": "2026-12-09T01:19:11Z",
       "update_age": "Recent"
     },
     {
