@@ -81,7 +81,7 @@
       "standard": false,
       "status": "no-index",
       "artifacts": [],
-      "last_updated": "2026-12-01T15:02:19Z",
+      "last_updated": "2026-12-11T03:36:39Z",
       "update_age": "Recent"
     },
     {
@@ -124,7 +124,7 @@
       "standard": false,
       "status": "no-index",
       "artifacts": [],
-      "last_updated": "2026-11-14T04:36:11Z",
+      "last_updated": "2026-12-11T02:42:47Z",
       "update_age": "Recent"
     },
     {
@@ -380,7 +380,7 @@
       "standard": false,
       "status": "no-index",
       "artifacts": [],
-      "last_updated": "2026-12-09T20:41:10Z",
+      "last_updated": "2026-12-11T03:18:35Z",
       "update_age": "Recent"
     },
     {
@@ -1375,7 +1375,7 @@
       "standard": false,
       "status": "no-release",
       "artifacts": [],
-      "last_updated": "2026-12-09T20:45:46Z",
+      "last_updated": "2026-12-11T08:49:04Z",
       "update_age": "Recent"
     },
     {
@@ -2076,7 +2076,7 @@
       "standard": false,
       "status": "no-index",
       "artifacts": [],
-      "last_updated": "2026-12-08T21:39:17Z",
+      "last_updated": "2026-12-10T12:55:58Z",
       "update_age": "Recent"
     },
     {
@@ -2227,7 +2227,7 @@
       "standard": false,
       "status": "no-index",
       "artifacts": [],
-      "last_updated": "2026-12-05T23:33:11Z",
+      "last_updated": "2026-12-10T15:10:16Z",
       "update_age": "Recent"
     },
     {
@@ -2937,7 +2937,7 @@
       "standard": false,
       "status": "no-index",
       "artifacts": [],
-      "last_updated": "2026-12-09T15:44:43Z",
+      "last_updated": "2026-12-10T15:04:42Z",
       "update_age": "Recent"
     },
     {
@@ -3439,7 +3439,7 @@
       "repository_url": "https://github.com/pharo-project/pharo",
       "project_url": "https://github.com/pharo-project/pharo",
       "organization": "pharo-project",
-      "stars": 1522,
+      "stars": 1523,
       "categories": [
         "Uncategorized"
       ],
@@ -3456,7 +3456,7 @@
       "standard": false,
       "status": "no-index",
       "artifacts": [],
-      "last_updated": "2026-12-09T15:44:29Z",
+      "last_updated": "2026-12-10T15:10:38Z",
       "update_age": "Recent"
     },
     {
@@ -3719,7 +3719,7 @@
       "standard": false,
       "status": "no-release",
       "artifacts": [],
-      "last_updated": "2026-12-04T13:38:33Z",
+      "last_updated": "2026-12-11T09:29:09Z",
       "update_age": "Recent"
     },
     {
@@ -4071,7 +4071,7 @@
       "standard": false,
       "status": "no-index",
       "artifacts": [],
-      "last_updated": "2026-12-08T17:36:45Z",
+      "last_updated": "2026-12-10T14:23:05Z",
       "update_age": "Recent"
     },
     {
@@ -4186,8 +4186,8 @@
       "standard": false,
       "status": "no-index",
       "artifacts": [],
-      "last_updated": "2026-03-19T12:11:25Z",
-      "update_age": "This year"
+      "last_updated": "2026-12-10T12:28:27Z",
+      "update_age": "Recent"
     },
     {
       "name": "pharo-libsdl3",
@@ -4721,8 +4721,8 @@
       "standard": false,
       "status": "no-index",
       "artifacts": [],
-      "last_updated": "2024-10-28T10:03:36Z",
-      "update_age": "Over a year"
+      "last_updated": "2026-12-10T23:09:10Z",
+      "update_age": "Recent"
     },
     {
       "name": "pharo-tree-sitter",
@@ -4863,7 +4863,7 @@
       "standard": false,
       "status": "no-release",
       "artifacts": [],
-      "last_updated": "2026-12-09T14:15:27Z",
+      "last_updated": "2026-12-11T09:29:55Z",
       "update_age": "Recent"
     },
     {
@@ -5827,7 +5827,7 @@
       "standard": false,
       "status": "no-index",
       "artifacts": [],
-      "last_updated": "2026-12-09T01:19:11Z",
+      "last_updated": "2026-12-10T15:09:59Z",
       "update_age": "Recent"
     },
     {
@@ -6657,7 +6657,7 @@
       "standard": false,
       "status": "no-index",
       "artifacts": [],
-      "last_updated": "2026-12-09T20:30:36Z",
+      "last_updated": "2026-12-11T03:43:16Z",
       "update_age": "Recent"
     },
     {
