@@ -1914,7 +1914,7 @@
       "repository_url": "https://github.com/pharo-rdbms/glorp",
       "project_url": "https://github.com/pharo-rdbms/glorp",
       "organization": "pharo-rdbms",
-      "stars": 29,
+      "stars": 30,
       "categories": [
         "Data & Databases"
       ],
@@ -2227,7 +2227,7 @@
       "standard": false,
       "status": "no-index",
       "artifacts": [],
-      "last_updated": "2026-12-10T15:10:16Z",
+      "last_updated": "2026-12-12T11:45:57Z",
       "update_age": "Recent"
     },
     {
@@ -2937,7 +2937,7 @@
       "standard": false,
       "status": "no-index",
       "artifacts": [],
-      "last_updated": "2026-12-10T15:04:42Z",
+      "last_updated": "2026-12-12T11:38:18Z",
       "update_age": "Recent"
     },
     {
@@ -2946,7 +2946,7 @@
       "repository_url": "https://github.com/pharo-spec/NewTools-Baseliner",
       "project_url": "https://github.com/pharo-spec/NewTools-Baseliner",
       "organization": "pharo-spec",
-      "stars": 0,
+      "stars": 1,
       "categories": [
         "UI"
       ],
@@ -3439,7 +3439,7 @@
       "repository_url": "https://github.com/pharo-project/pharo",
       "project_url": "https://github.com/pharo-project/pharo",
       "organization": "pharo-project",
-      "stars": 1523,
+      "stars": 1522,
       "categories": [
         "Uncategorized"
       ],
@@ -3456,7 +3456,7 @@
       "standard": false,
       "status": "no-index",
       "artifacts": [],
-      "last_updated": "2026-12-10T15:10:38Z",
+      "last_updated": "2026-12-12T07:14:00Z",
       "update_age": "Recent"
     },
     {
@@ -4673,7 +4673,7 @@
       "repository_url": "https://github.com/pharo-rdbms/Pharo-SQLite3",
       "project_url": "https://github.com/pharo-rdbms/Pharo-SQLite3",
       "organization": "pharo-rdbms",
-      "stars": 24,
+      "stars": 25,
       "categories": [
         "Data & Databases"
       ],
@@ -4721,7 +4721,7 @@
       "standard": false,
       "status": "no-index",
       "artifacts": [],
-      "last_updated": "2026-12-10T23:09:10Z",
+      "last_updated": "2026-12-11T17:13:16Z",
       "update_age": "Recent"
     },
     {
@@ -4818,7 +4818,7 @@
       "repository_url": "https://github.com/pharo-project/pharo-vm",
       "project_url": "https://github.com/pharo-project/pharo-vm",
       "organization": "pharo-project",
-      "stars": 146,
+      "stars": 147,
       "categories": [
         "Language & Compiler"
       ],
@@ -4829,7 +4829,7 @@
       "standard": false,
       "status": "no-index",
       "artifacts": [],
-      "last_updated": "2026-12-10T11:44:00Z",
+      "last_updated": "2026-12-11T13:54:31Z",
       "update_age": "Recent"
     },
     {
@@ -5053,7 +5053,7 @@
       "repository_url": "https://github.com/pharo-graphics/PharoSDL3",
       "project_url": "https://github.com/pharo-graphics/PharoSDL3",
       "organization": "pharo-graphics",
-      "stars": 6,
+      "stars": 7,
       "categories": [
         "Graphics & Visualization"
       ],
@@ -5427,7 +5427,7 @@
       "standard": false,
       "status": "no-release",
       "artifacts": [],
-      "last_updated": "2026-12-10T01:00:56Z",
+      "last_updated": "2026-12-12T02:40:01Z",
       "update_age": "Recent"
     },
     {
@@ -5563,7 +5563,7 @@
       "standard": false,
       "status": "no-index",
       "artifacts": [],
-      "last_updated": "2026-11-18T16:57:24Z",
+      "last_updated": "2026-12-12T11:38:48Z",
       "update_age": "Recent"
     },
     {
@@ -5613,7 +5613,7 @@
       "repository_url": "https://github.com/SeasideSt/Seaside",
       "project_url": "https://github.com/SeasideSt/Seaside",
       "organization": "SeasideSt",
-      "stars": 568,
+      "stars": 569,
       "categories": [
         "Web"
       ],
@@ -5677,7 +5677,7 @@
       "repository_url": "https://github.com/SeasideSt/Seaside-website",
       "project_url": "https://github.com/SeasideSt/Seaside-website",
       "organization": "SeasideSt",
-      "stars": 1,
+      "stars": 2,
       "categories": [
         "Web"
       ],
