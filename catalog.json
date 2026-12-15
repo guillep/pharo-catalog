@@ -81,7 +81,7 @@
       "standard": false,
       "status": "no-index",
       "artifacts": [],
-      "last_updated": "2026-12-11T03:36:39Z",
+      "last_updated": "2026-12-14T15:08:51Z",
       "update_age": "Recent"
     },
     {
@@ -124,7 +124,7 @@
       "standard": false,
       "status": "no-index",
       "artifacts": [],
-      "last_updated": "2026-12-11T02:42:47Z",
+      "last_updated": "2026-12-14T14:53:46Z",
       "update_age": "Recent"
     },
     {
@@ -380,7 +380,7 @@
       "standard": false,
       "status": "no-index",
       "artifacts": [],
-      "last_updated": "2026-12-11T03:18:35Z",
+      "last_updated": "2026-12-14T15:29:31Z",
       "update_age": "Recent"
     },
     {
@@ -2058,7 +2058,7 @@
       "status": "no-release",
       "artifacts": [],
       "last_updated": "2026-11-15T11:26:58Z",
-      "update_age": "Recent"
+      "update_age": "3 months"
     },
     {
       "name": "gtk-bundle-builder",
@@ -3439,7 +3439,7 @@
       "repository_url": "https://github.com/pharo-project/pharo",
       "project_url": "https://github.com/pharo-project/pharo",
       "organization": "pharo-project",
-      "stars": 1521,
+      "stars": 1523,
       "categories": [
         "Uncategorized"
       ],
@@ -3456,7 +3456,7 @@
       "standard": false,
       "status": "no-index",
       "artifacts": [],
-      "last_updated": "2026-12-12T23:06:14Z",
+      "last_updated": "2026-12-15T13:51:11Z",
       "update_age": "Recent"
     },
     {
@@ -4071,7 +4071,7 @@
       "standard": false,
       "status": "no-index",
       "artifacts": [],
-      "last_updated": "2026-12-10T14:23:05Z",
+      "last_updated": "2026-12-14T12:57:35Z",
       "update_age": "Recent"
     },
     {
@@ -4937,7 +4937,7 @@
       "status": "no-index",
       "artifacts": [],
       "last_updated": "2026-09-16T13:48:01Z",
-      "update_age": "3 months"
+      "update_age": "This year"
     },
     {
       "name": "PharoCommKit",
@@ -5168,7 +5168,7 @@
       "repository_url": "https://github.com/pillar-markup/pillar",
       "project_url": "https://github.com/pillar-markup/pillar",
       "organization": "pillar-markup",
-      "stars": 59,
+      "stars": 57,
       "categories": [
         "Uncategorized"
       ],
@@ -5325,7 +5325,7 @@
       "standard": false,
       "status": "no-release",
       "artifacts": [],
-      "last_updated": "2026-12-03T17:52:43Z",
+      "last_updated": "2026-12-15T14:35:53Z",
       "update_age": "Recent"
     },
     {
@@ -5952,7 +5952,7 @@
       "standard": false,
       "status": "no-index",
       "artifacts": [],
-      "last_updated": "2026-12-09T17:34:21Z",
+      "last_updated": "2026-12-14T20:39:08Z",
       "update_age": "Recent"
     },
     {
@@ -6679,7 +6679,7 @@
       "standard": false,
       "status": "no-index",
       "artifacts": [],
-      "last_updated": "2026-12-11T03:43:16Z",
+      "last_updated": "2026-12-14T15:05:56Z",
       "update_age": "Recent"
     },
     {
