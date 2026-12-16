@@ -2937,7 +2937,7 @@
       "standard": false,
       "status": "no-index",
       "artifacts": [],
-      "last_updated": "2026-12-13T09:46:47Z",
+      "last_updated": "2026-12-15T17:20:34Z",
       "update_age": "Recent"
     },
     {
@@ -3456,7 +3456,7 @@
       "standard": false,
       "status": "no-index",
       "artifacts": [],
-      "last_updated": "2026-12-15T13:51:11Z",
+      "last_updated": "2026-12-16T08:56:08Z",
       "update_age": "Recent"
     },
     {
@@ -4607,8 +4607,8 @@
       "standard": false,
       "status": "no-release",
       "artifacts": [],
-      "last_updated": "2026-10-08T20:46:11Z",
-      "update_age": "3 months"
+      "last_updated": "2026-12-15T21:43:56Z",
+      "update_age": "Recent"
     },
     {
       "name": "pharo-sound",
@@ -5368,7 +5368,7 @@
       "standard": false,
       "status": "no-release",
       "artifacts": [],
-      "last_updated": "2026-12-14T11:14:04Z",
+      "last_updated": "2026-12-16T07:19:25Z",
       "update_age": "Recent"
     },
     {
@@ -5652,8 +5652,8 @@
       "standard": false,
       "status": "no-index",
       "artifacts": [],
-      "last_updated": "2026-07-10T05:59:49Z",
-      "update_age": "This year"
+      "last_updated": "2026-12-16T07:27:19Z",
+      "update_age": "Recent"
     },
     {
       "name": "Seaside-Legacy30",
