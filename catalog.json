@@ -380,7 +380,7 @@
       "standard": false,
       "status": "no-index",
       "artifacts": [],
-      "last_updated": "2026-12-16T18:55:39Z",
+      "last_updated": "2026-12-18T18:26:06Z",
       "update_age": "Recent"
     },
     {
@@ -1375,7 +1375,7 @@
       "standard": false,
       "status": "no-release",
       "artifacts": [],
-      "last_updated": "2026-12-11T08:49:04Z",
+      "last_updated": "2026-12-18T14:33:44Z",
       "update_age": "Recent"
     },
     {
@@ -1887,7 +1887,7 @@
       "status": "no-index",
       "artifacts": [],
       "last_updated": "2026-11-18T16:13:40Z",
-      "update_age": "Recent"
+      "update_age": "3 months"
     },
     {
       "name": "GitHubMarkdown",
@@ -2937,7 +2937,7 @@
       "standard": false,
       "status": "no-index",
       "artifacts": [],
-      "last_updated": "2026-12-17T07:37:21Z",
+      "last_updated": "2026-12-18T16:30:34Z",
       "update_age": "Recent"
     },
     {
@@ -3439,7 +3439,7 @@
       "repository_url": "https://github.com/pharo-project/pharo",
       "project_url": "https://github.com/pharo-project/pharo",
       "organization": "pharo-project",
-      "stars": 1523,
+      "stars": 1524,
       "categories": [
         "Uncategorized"
       ],
@@ -3456,7 +3456,7 @@
       "standard": false,
       "status": "no-index",
       "artifacts": [],
-      "last_updated": "2026-12-18T02:18:52Z",
+      "last_updated": "2026-12-18T14:55:09Z",
       "update_age": "Recent"
     },
     {
@@ -3578,8 +3578,8 @@
       "standard": false,
       "status": "no-index",
       "artifacts": [],
-      "last_updated": "2025-08-07T08:04:32Z",
-      "update_age": "Over a year"
+      "last_updated": "2026-12-18T12:51:43Z",
+      "update_age": "Recent"
     },
     {
       "name": "pharo-archlinux",
@@ -3719,7 +3719,7 @@
       "standard": false,
       "status": "no-release",
       "artifacts": [],
-      "last_updated": "2026-12-11T09:29:09Z",
+      "last_updated": "2026-12-18T10:14:38Z",
       "update_age": "Recent"
     },
     {
@@ -4863,7 +4863,7 @@
       "standard": false,
       "status": "no-release",
       "artifacts": [],
-      "last_updated": "2026-12-11T09:29:55Z",
+      "last_updated": "2026-12-18T10:15:05Z",
       "update_age": "Recent"
     },
     {
@@ -5849,7 +5849,7 @@
       "standard": false,
       "status": "no-index",
       "artifacts": [],
-      "last_updated": "2026-12-17T23:00:08Z",
+      "last_updated": "2026-12-18T17:25:12Z",
       "update_age": "Recent"
     },
     {
@@ -5952,7 +5952,7 @@
       "standard": false,
       "status": "no-index",
       "artifacts": [],
-      "last_updated": "2026-12-14T20:39:08Z",
+      "last_updated": "2026-12-18T16:35:05Z",
       "update_age": "Recent"
     },
     {
@@ -6512,7 +6512,7 @@
       "standard": false,
       "status": "no-index",
       "artifacts": [],
-      "last_updated": "2026-12-13T20:56:45Z",
+      "last_updated": "2026-12-18T16:34:04Z",
       "update_age": "Recent"
     },
     {
