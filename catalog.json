@@ -380,7 +380,7 @@
       "standard": false,
       "status": "no-index",
       "artifacts": [],
-      "last_updated": "2026-12-18T18:26:06Z",
+      "last_updated": "2026-12-22T03:37:00Z",
       "update_age": "Recent"
     },
     {
@@ -420,25 +420,6 @@
       "artifacts": [],
       "last_updated": "2024-09-10T19:04:33Z",
       "update_age": "Over a year"
-    },
-    {
-      "name": "Bloc-Plotter",
-      "description": "A little library to play with charts and plot in Bloc",
-      "repository_url": "https://github.com/pharo-graphics/Bloc-Plotter",
-      "project_url": "https://github.com/pharo-graphics/Bloc-Plotter",
-      "organization": "pharo-graphics",
-      "stars": 0,
-      "categories": [
-        "Graphics & Visualization"
-      ],
-      "tags": [
-        "graphics"
-      ],
-      "standard": false,
-      "status": "no-index",
-      "artifacts": [],
-      "last_updated": "2026-12-08T10:04:20Z",
-      "update_age": "Recent"
     },
     {
       "name": "BlocBenchs",
@@ -2462,7 +2443,7 @@
       "standard": false,
       "status": "no-index",
       "artifacts": [],
-      "last_updated": "2026-12-13T17:12:36Z",
+      "last_updated": "2026-12-21T13:49:49Z",
       "update_age": "Recent"
     },
     {
@@ -2626,7 +2607,7 @@
       "standard": false,
       "status": "no-index",
       "artifacts": [],
-      "last_updated": "2026-12-01T13:04:22Z",
+      "last_updated": "2026-12-21T13:57:35Z",
       "update_age": "Recent"
     },
     {
@@ -2762,6 +2743,25 @@
       "update_age": "Over a year"
     },
     {
+      "name": "Miroplo",
+      "description": "A little library to play with charts and plot in Bloc",
+      "repository_url": "https://github.com/pharo-graphics/Miroplo",
+      "project_url": "https://github.com/pharo-graphics/Miroplo",
+      "organization": "pharo-graphics",
+      "stars": 0,
+      "categories": [
+        "Graphics & Visualization"
+      ],
+      "tags": [
+        "graphics"
+      ],
+      "standard": false,
+      "status": "no-index",
+      "artifacts": [],
+      "last_updated": "2026-12-21T16:02:09Z",
+      "update_age": "Recent"
+    },
+    {
       "name": "mongotalk",
       "description": "A Pharo driver for MongoDB ",
       "repository_url": "https://github.com/pharo-nosql/mongotalk",
@@ -2859,7 +2859,7 @@
       "status": "standard",
       "artifacts": [],
       "last_updated": "2026-09-22T11:03:04Z",
-      "update_age": "3 months"
+      "update_age": "This year"
     },
     {
       "name": "naive-bayes-classifier",
@@ -2937,7 +2937,7 @@
       "standard": false,
       "status": "no-index",
       "artifacts": [],
-      "last_updated": "2026-12-20T16:40:30Z",
+      "last_updated": "2026-12-21T16:29:59Z",
       "update_age": "Recent"
     },
     {
@@ -3439,7 +3439,7 @@
       "repository_url": "https://github.com/pharo-project/pharo",
       "project_url": "https://github.com/pharo-project/pharo",
       "organization": "pharo-project",
-      "stars": 1524,
+      "stars": 1525,
       "categories": [
         "Uncategorized"
       ],
@@ -3456,7 +3456,7 @@
       "standard": false,
       "status": "no-index",
       "artifacts": [],
-      "last_updated": "2026-12-20T19:15:48Z",
+      "last_updated": "2026-12-21T20:34:37Z",
       "update_age": "Recent"
     },
     {
@@ -3495,7 +3495,7 @@
       "status": "no-release",
       "artifacts": [],
       "last_updated": "2026-09-22T11:02:47Z",
-      "update_age": "3 months"
+      "update_age": "This year"
     },
     {
       "name": "pharo-32to64-converter",
@@ -5069,7 +5069,7 @@
       "standard": false,
       "status": "no-index",
       "artifacts": [],
-      "last_updated": "2026-12-08T21:09:08Z",
+      "last_updated": "2026-12-21T19:49:12Z",
       "update_age": "Recent"
     },
     {
@@ -5390,6 +5390,25 @@
       "artifacts": [],
       "last_updated": "2026-07-14T13:00:14Z",
       "update_age": "This year"
+    },
+    {
+      "name": "Rainbows",
+      "description": "This project is a collection of color palette mainly for visualizations",
+      "repository_url": "https://github.com/pharo-graphics/Rainbows",
+      "project_url": "https://github.com/pharo-graphics/Rainbows",
+      "organization": "pharo-graphics",
+      "stars": 0,
+      "categories": [
+        "Graphics & Visualization"
+      ],
+      "tags": [
+        "graphics"
+      ],
+      "standard": false,
+      "status": "no-release",
+      "artifacts": [],
+      "last_updated": "2026-12-21T16:02:08Z",
+      "update_age": "Recent"
     },
     {
       "name": "ReadWriteLock",
@@ -5849,7 +5868,7 @@
       "standard": false,
       "status": "no-index",
       "artifacts": [],
-      "last_updated": "2026-12-20T09:21:28Z",
+      "last_updated": "2026-12-21T13:40:31Z",
       "update_age": "Recent"
     },
     {
