@@ -543,7 +543,7 @@
       "standard": false,
       "status": "no-index",
       "artifacts": [],
-      "last_updated": "2026-12-07T08:58:10Z",
+      "last_updated": "2026-12-23T03:08:14Z",
       "update_age": "Recent"
     },
     {
@@ -2597,7 +2597,7 @@
       "repository_url": "https://github.com/pharo-contributions/MethodProxies",
       "project_url": "https://github.com/pharo-contributions/MethodProxies",
       "organization": "pharo-contributions",
-      "stars": 10,
+      "stars": 11,
       "categories": [
         "Uncategorized"
       ],
@@ -3456,7 +3456,7 @@
       "standard": false,
       "status": "no-index",
       "artifacts": [],
-      "last_updated": "2026-12-21T20:34:37Z",
+      "last_updated": "2026-12-23T02:31:12Z",
       "update_age": "Recent"
     },
     {
@@ -3533,8 +3533,8 @@
       "standard": false,
       "status": "no-index",
       "artifacts": [],
-      "last_updated": "2026-04-14T15:48:46Z",
-      "update_age": "This year"
+      "last_updated": "2026-12-23T03:08:09Z",
+      "update_age": "Recent"
     },
     {
       "name": "pharo-agent",
@@ -4012,8 +4012,8 @@
       "standard": false,
       "status": "no-release",
       "artifacts": [],
-      "last_updated": "2026-04-14T16:20:06Z",
-      "update_age": "This year"
+      "last_updated": "2026-12-23T03:08:11Z",
+      "update_age": "Recent"
     },
     {
       "name": "pharo-icon-packs",
@@ -4051,8 +4051,8 @@
       "standard": false,
       "status": "no-index",
       "artifacts": [],
-      "last_updated": "2026-10-12T19:00:54Z",
-      "update_age": "3 months"
+      "last_updated": "2026-12-23T03:08:07Z",
+      "update_age": "Recent"
     },
     {
       "name": "pharo-launcher",
@@ -4250,9 +4250,9 @@
         "llm"
       ],
       "standard": false,
-      "status": "no-release",
+      "status": "no-index",
       "artifacts": [],
-      "last_updated": "2026-11-23T14:05:56Z",
+      "last_updated": "2026-12-23T03:08:12Z",
       "update_age": "Recent"
     },
     {
@@ -4335,8 +4335,8 @@
       "standard": false,
       "status": "no-index",
       "artifacts": [],
-      "last_updated": "2026-07-08T11:55:54Z",
-      "update_age": "This year"
+      "last_updated": "2026-12-23T03:08:08Z",
+      "update_age": "Recent"
     },
     {
       "name": "pharo-minimal-scripts",
@@ -4829,7 +4829,7 @@
       "standard": false,
       "status": "no-index",
       "artifacts": [],
-      "last_updated": "2026-12-20T11:09:29Z",
+      "last_updated": "2026-12-23T00:39:49Z",
       "update_age": "Recent"
     },
     {
@@ -5069,7 +5069,7 @@
       "standard": false,
       "status": "no-index",
       "artifacts": [],
-      "last_updated": "2026-12-21T19:49:12Z",
+      "last_updated": "2026-12-23T00:26:34Z",
       "update_age": "Recent"
     },
     {
@@ -5312,7 +5312,7 @@
       "repository_url": "https://github.com/pharo-pulsar/pulsar",
       "project_url": "https://github.com/pharo-pulsar/pulsar",
       "organization": "pharo-pulsar",
-      "stars": 11,
+      "stars": 12,
       "categories": [
         "Development Environment"
       ],
@@ -5407,7 +5407,7 @@
       "standard": false,
       "status": "no-release",
       "artifacts": [],
-      "last_updated": "2026-12-21T16:02:08Z",
+      "last_updated": "2026-12-22T21:43:05Z",
       "update_age": "Recent"
     },
     {
@@ -6079,6 +6079,23 @@
       "artifacts": [],
       "last_updated": "2026-11-07T00:27:09Z",
       "update_age": "3 months"
+    },
+    {
+      "name": "SubProcess",
+      "description": "Run and talk to OS processes : spawn commands, stream their I/O, wait, stop them. A small C library keeps the VM from blocking on macOS, Linux and Windows.",
+      "repository_url": "https://github.com/pharo-project/SubProcess",
+      "project_url": "https://github.com/pharo-project/SubProcess",
+      "organization": "pharo-project",
+      "stars": 1,
+      "categories": [
+        "Untagged"
+      ],
+      "tags": [],
+      "standard": false,
+      "status": "no-index",
+      "artifacts": [],
+      "last_updated": "2026-12-22T17:59:52Z",
+      "update_age": "Recent"
     },
     {
       "name": "support-vector-machines",
