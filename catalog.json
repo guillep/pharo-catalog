@@ -380,7 +380,7 @@
       "standard": false,
       "status": "no-index",
       "artifacts": [],
-      "last_updated": "2026-12-22T03:37:00Z",
+      "last_updated": "2026-12-23T22:48:24Z",
       "update_age": "Recent"
     },
     {
@@ -2208,7 +2208,7 @@
       "standard": false,
       "status": "no-index",
       "artifacts": [],
-      "last_updated": "2026-12-16T18:47:59Z",
+      "last_updated": "2026-12-23T19:36:44Z",
       "update_age": "Recent"
     },
     {
@@ -2758,7 +2758,7 @@
       "standard": false,
       "status": "no-index",
       "artifacts": [],
-      "last_updated": "2026-12-21T16:02:09Z",
+      "last_updated": "2026-12-23T22:18:53Z",
       "update_age": "Recent"
     },
     {
@@ -2937,7 +2937,7 @@
       "standard": false,
       "status": "no-index",
       "artifacts": [],
-      "last_updated": "2026-12-21T16:29:59Z",
+      "last_updated": "2026-12-23T20:18:21Z",
       "update_age": "Recent"
     },
     {
@@ -3439,7 +3439,7 @@
       "repository_url": "https://github.com/pharo-project/pharo",
       "project_url": "https://github.com/pharo-project/pharo",
       "organization": "pharo-project",
-      "stars": 1525,
+      "stars": 1526,
       "categories": [
         "Uncategorized"
       ],
@@ -3456,7 +3456,7 @@
       "standard": false,
       "status": "no-index",
       "artifacts": [],
-      "last_updated": "2026-12-23T02:31:12Z",
+      "last_updated": "2026-12-23T22:56:49Z",
       "update_age": "Recent"
     },
     {
@@ -3780,7 +3780,7 @@
       "status": "no-release",
       "artifacts": [],
       "last_updated": "2026-11-23T17:06:33Z",
-      "update_age": "Recent"
+      "update_age": "3 months"
     },
     {
       "name": "pharo-copilot",
@@ -5868,7 +5868,7 @@
       "standard": false,
       "status": "no-index",
       "artifacts": [],
-      "last_updated": "2026-12-21T13:40:31Z",
+      "last_updated": "2026-12-23T22:47:33Z",
       "update_age": "Recent"
     },
     {
@@ -5971,7 +5971,7 @@
       "standard": false,
       "status": "no-index",
       "artifacts": [],
-      "last_updated": "2026-12-18T16:35:05Z",
+      "last_updated": "2026-12-24T01:46:13Z",
       "update_age": "Recent"
     },
     {
@@ -6086,7 +6086,7 @@
       "repository_url": "https://github.com/pharo-project/SubProcess",
       "project_url": "https://github.com/pharo-project/SubProcess",
       "organization": "pharo-project",
-      "stars": 1,
+      "stars": 2,
       "categories": [
         "Untagged"
       ],
@@ -6715,7 +6715,7 @@
       "standard": false,
       "status": "no-index",
       "artifacts": [],
-      "last_updated": "2026-12-14T15:05:56Z",
+      "last_updated": "2026-12-24T01:26:16Z",
       "update_age": "Recent"
     },
     {
