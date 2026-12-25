@@ -543,7 +543,7 @@
       "standard": false,
       "status": "no-index",
       "artifacts": [],
-      "last_updated": "2026-12-23T03:08:14Z",
+      "last_updated": "2026-12-25T02:08:37Z",
       "update_age": "Recent"
     },
     {
@@ -2758,7 +2758,7 @@
       "standard": false,
       "status": "no-index",
       "artifacts": [],
-      "last_updated": "2026-12-23T22:18:53Z",
+      "last_updated": "2026-12-24T19:03:09Z",
       "update_age": "Recent"
     },
     {
@@ -2937,7 +2937,7 @@
       "standard": false,
       "status": "no-index",
       "artifacts": [],
-      "last_updated": "2026-12-23T20:18:21Z",
+      "last_updated": "2026-12-24T16:52:54Z",
       "update_age": "Recent"
     },
     {
@@ -3439,7 +3439,7 @@
       "repository_url": "https://github.com/pharo-project/pharo",
       "project_url": "https://github.com/pharo-project/pharo",
       "organization": "pharo-project",
-      "stars": 1526,
+      "stars": 1527,
       "categories": [
         "Uncategorized"
       ],
@@ -3456,7 +3456,7 @@
       "standard": false,
       "status": "no-index",
       "artifacts": [],
-      "last_updated": "2026-12-23T22:56:49Z",
+      "last_updated": "2026-12-24T16:55:31Z",
       "update_age": "Recent"
     },
     {
@@ -3615,7 +3615,7 @@
       "status": "no-index",
       "artifacts": [],
       "last_updated": "2026-11-24T21:11:53Z",
-      "update_age": "Recent"
+      "update_age": "3 months"
     },
     {
       "name": "pharo-bench-tester",
@@ -4051,7 +4051,7 @@
       "standard": false,
       "status": "no-index",
       "artifacts": [],
-      "last_updated": "2026-12-23T03:08:07Z",
+      "last_updated": "2026-12-25T02:28:18Z",
       "update_age": "Recent"
     },
     {
@@ -4252,7 +4252,7 @@
       "standard": false,
       "status": "no-index",
       "artifacts": [],
-      "last_updated": "2026-12-23T03:08:12Z",
+      "last_updated": "2026-12-25T02:44:41Z",
       "update_age": "Recent"
     },
     {
@@ -4954,7 +4954,7 @@
       "status": "no-release",
       "artifacts": [],
       "last_updated": "2026-11-24T15:13:29Z",
-      "update_age": "Recent"
+      "update_age": "3 months"
     },
     {
       "name": "pharodays",
@@ -5671,7 +5671,7 @@
       "standard": false,
       "status": "no-index",
       "artifacts": [],
-      "last_updated": "2026-12-17T11:01:27Z",
+      "last_updated": "2026-12-24T08:49:36Z",
       "update_age": "Recent"
     },
     {
