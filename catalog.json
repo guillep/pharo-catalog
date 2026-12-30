@@ -81,7 +81,7 @@
       "standard": false,
       "status": "no-index",
       "artifacts": [],
-      "last_updated": "2026-12-14T15:08:51Z",
+      "last_updated": "2026-12-29T05:38:53Z",
       "update_age": "Recent"
     },
     {
@@ -380,7 +380,7 @@
       "standard": false,
       "status": "no-index",
       "artifacts": [],
-      "last_updated": "2026-12-29T03:44:17Z",
+      "last_updated": "2026-12-29T05:37:15Z",
       "update_age": "Recent"
     },
     {
@@ -750,7 +750,7 @@
       "status": "no-index",
       "artifacts": [],
       "last_updated": "2026-11-29T11:01:52Z",
-      "update_age": "Recent"
+      "update_age": "3 months"
     },
     {
       "name": "Containers-AVLTree",
@@ -796,7 +796,7 @@
       "status": "no-index",
       "artifacts": [],
       "last_updated": "2026-11-29T11:01:56Z",
-      "update_age": "Recent"
+      "update_age": "3 months"
     },
     {
       "name": "Containers-BinarySearchTree",
@@ -819,7 +819,7 @@
       "status": "no-index",
       "artifacts": [],
       "last_updated": "2026-11-29T11:01:59Z",
-      "update_age": "Recent"
+      "update_age": "3 months"
     },
     {
       "name": "Containers-BPlusTree",
@@ -842,7 +842,7 @@
       "status": "no-index",
       "artifacts": [],
       "last_updated": "2026-11-29T11:01:54Z",
-      "update_age": "Recent"
+      "update_age": "3 months"
     },
     {
       "name": "Containers-BTree",
@@ -865,7 +865,7 @@
       "status": "no-index",
       "artifacts": [],
       "last_updated": "2026-11-29T15:18:58Z",
-      "update_age": "Recent"
+      "update_age": "3 months"
     },
     {
       "name": "Containers-Buffer",
@@ -888,7 +888,7 @@
       "status": "no-index",
       "artifacts": [],
       "last_updated": "2026-11-29T11:02:01Z",
-      "update_age": "Recent"
+      "update_age": "3 months"
     },
     {
       "name": "Containers-ChainedDictionary",
@@ -911,7 +911,7 @@
       "status": "no-index",
       "artifacts": [],
       "last_updated": "2026-11-29T11:02:03Z",
-      "update_age": "Recent"
+      "update_age": "3 months"
     },
     {
       "name": "Containers-Deque",
@@ -934,7 +934,7 @@
       "status": "no-index",
       "artifacts": [],
       "last_updated": "2026-11-29T11:02:05Z",
-      "update_age": "Recent"
+      "update_age": "3 months"
     },
     {
       "name": "Containers-HashTable",
@@ -981,7 +981,7 @@
       "status": "no-index",
       "artifacts": [],
       "last_updated": "2026-11-29T16:50:32Z",
-      "update_age": "Recent"
+      "update_age": "3 months"
     },
     {
       "name": "Containers-KeyedTree",
@@ -1004,7 +1004,7 @@
       "status": "no-index",
       "artifacts": [],
       "last_updated": "2026-11-29T11:02:07Z",
-      "update_age": "Recent"
+      "update_age": "3 months"
     },
     {
       "name": "Containers-OrderedSet",
@@ -1029,7 +1029,7 @@
       "status": "no-index",
       "artifacts": [],
       "last_updated": "2026-11-29T11:02:12Z",
-      "update_age": "Recent"
+      "update_age": "3 months"
     },
     {
       "name": "Containers-OrderPreservingDictionary",
@@ -1052,7 +1052,7 @@
       "status": "no-index",
       "artifacts": [],
       "last_updated": "2026-11-29T11:08:46Z",
-      "update_age": "Recent"
+      "update_age": "3 months"
     },
     {
       "name": "Containers-PersistentArray",
@@ -1075,7 +1075,7 @@
       "status": "no-index",
       "artifacts": [],
       "last_updated": "2026-11-29T11:02:14Z",
-      "update_age": "Recent"
+      "update_age": "3 months"
     },
     {
       "name": "Containers-PersistentQueue",
@@ -1094,7 +1094,7 @@
       "status": "no-release",
       "artifacts": [],
       "last_updated": "2026-11-29T16:20:55Z",
-      "update_age": "Recent"
+      "update_age": "3 months"
     },
     {
       "name": "Containers-PriorityQueue",
@@ -1117,7 +1117,7 @@
       "status": "no-index",
       "artifacts": [],
       "last_updated": "2026-11-29T14:50:35Z",
-      "update_age": "Recent"
+      "update_age": "3 months"
     },
     {
       "name": "Containers-Queue",
@@ -1140,7 +1140,7 @@
       "status": "no-index",
       "artifacts": [],
       "last_updated": "2026-11-29T11:02:16Z",
-      "update_age": "Recent"
+      "update_age": "3 months"
     },
     {
       "name": "Containers-RedBlackTree",
@@ -1163,7 +1163,7 @@
       "status": "no-index",
       "artifacts": [],
       "last_updated": "2026-11-29T11:02:18Z",
-      "update_age": "Recent"
+      "update_age": "3 months"
     },
     {
       "name": "Containers-RTree",
@@ -1205,7 +1205,7 @@
       "status": "no-index",
       "artifacts": [],
       "last_updated": "2026-11-29T13:24:06Z",
-      "update_age": "Recent"
+      "update_age": "3 months"
     },
     {
       "name": "Containers-SmallOrderedSet",
@@ -1228,7 +1228,7 @@
       "status": "no-index",
       "artifacts": [],
       "last_updated": "2026-11-29T11:02:22Z",
-      "update_age": "Recent"
+      "update_age": "3 months"
     },
     {
       "name": "Containers-Stack",
@@ -1254,7 +1254,7 @@
       "status": "no-index",
       "artifacts": [],
       "last_updated": "2026-11-29T11:02:24Z",
-      "update_age": "Recent"
+      "update_age": "3 months"
     },
     {
       "name": "Containers-Treap",
@@ -1273,7 +1273,7 @@
       "status": "no-release",
       "artifacts": [],
       "last_updated": "2026-11-29T16:20:24Z",
-      "update_age": "Recent"
+      "update_age": "3 months"
     },
     {
       "name": "Containers-Trie",
@@ -1296,7 +1296,7 @@
       "status": "no-index",
       "artifacts": [],
       "last_updated": "2026-11-29T10:52:08Z",
-      "update_age": "Recent"
+      "update_age": "3 months"
     },
     {
       "name": "Containers-UniqueOrdered",
@@ -1319,7 +1319,7 @@
       "status": "no-index",
       "artifacts": [],
       "last_updated": "2026-11-29T11:02:26Z",
-      "update_age": "Recent"
+      "update_age": "3 months"
     },
     {
       "name": "contour-plot",
@@ -2208,7 +2208,7 @@
       "standard": false,
       "status": "no-index",
       "artifacts": [],
-      "last_updated": "2026-12-28T22:24:34Z",
+      "last_updated": "2026-12-30T00:26:58Z",
       "update_age": "Recent"
     },
     {
@@ -2758,7 +2758,7 @@
       "standard": false,
       "status": "no-index",
       "artifacts": [],
-      "last_updated": "2026-12-28T12:05:45Z",
+      "last_updated": "2026-12-29T11:50:23Z",
       "update_age": "Recent"
     },
     {
@@ -2937,7 +2937,7 @@
       "standard": false,
       "status": "no-index",
       "artifacts": [],
-      "last_updated": "2026-12-28T08:22:29Z",
+      "last_updated": "2026-12-29T12:31:58Z",
       "update_age": "Recent"
     },
     {
@@ -3456,7 +3456,7 @@
       "standard": false,
       "status": "no-index",
       "artifacts": [],
-      "last_updated": "2026-12-28T23:55:15Z",
+      "last_updated": "2026-12-29T22:31:10Z",
       "update_age": "Recent"
     },
     {
@@ -4818,7 +4818,7 @@
       "repository_url": "https://github.com/pharo-project/pharo-vm",
       "project_url": "https://github.com/pharo-project/pharo-vm",
       "organization": "pharo-project",
-      "stars": 147,
+      "stars": 148,
       "categories": [
         "Language & Compiler"
       ],
@@ -5069,7 +5069,7 @@
       "standard": false,
       "status": "no-index",
       "artifacts": [],
-      "last_updated": "2026-12-23T00:26:34Z",
+      "last_updated": "2026-12-29T17:57:55Z",
       "update_age": "Recent"
     },
     {
@@ -5368,7 +5368,7 @@
       "standard": false,
       "status": "no-release",
       "artifacts": [],
-      "last_updated": "2026-12-28T16:01:05Z",
+      "last_updated": "2026-12-29T10:07:50Z",
       "update_age": "Recent"
     },
     {
@@ -5868,7 +5868,7 @@
       "standard": false,
       "status": "no-index",
       "artifacts": [],
-      "last_updated": "2026-12-23T22:47:33Z",
+      "last_updated": "2026-12-30T00:22:56Z",
       "update_age": "Recent"
     },
     {
@@ -5971,7 +5971,7 @@
       "standard": false,
       "status": "no-index",
       "artifacts": [],
-      "last_updated": "2026-12-24T01:46:13Z",
+      "last_updated": "2026-12-30T02:35:22Z",
       "update_age": "Recent"
     },
     {
@@ -6715,7 +6715,7 @@
       "standard": false,
       "status": "no-index",
       "artifacts": [],
-      "last_updated": "2026-12-29T05:02:22Z",
+      "last_updated": "2026-12-30T02:35:22Z",
       "update_age": "Recent"
     },
     {
