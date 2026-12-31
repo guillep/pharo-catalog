@@ -773,7 +773,7 @@
       "status": "no-index",
       "artifacts": [],
       "last_updated": "2026-11-30T14:40:36Z",
-      "update_age": "Recent"
+      "update_age": "3 months"
     },
     {
       "name": "Containers-BinaryIndexedTree",
@@ -958,7 +958,7 @@
       "status": "no-index",
       "artifacts": [],
       "last_updated": "2026-11-30T17:02:53Z",
-      "update_age": "Recent"
+      "update_age": "3 months"
     },
     {
       "name": "Containers-KDTree",
@@ -2208,7 +2208,7 @@
       "standard": false,
       "status": "no-index",
       "artifacts": [],
-      "last_updated": "2026-12-30T00:26:58Z",
+      "last_updated": "2026-12-30T12:44:17Z",
       "update_age": "Recent"
     },
     {
@@ -2937,7 +2937,7 @@
       "standard": false,
       "status": "no-index",
       "artifacts": [],
-      "last_updated": "2026-12-29T12:31:58Z",
+      "last_updated": "2026-12-30T17:47:03Z",
       "update_age": "Recent"
     },
     {
@@ -3439,7 +3439,7 @@
       "repository_url": "https://github.com/pharo-project/pharo",
       "project_url": "https://github.com/pharo-project/pharo",
       "organization": "pharo-project",
-      "stars": 1528,
+      "stars": 1527,
       "categories": [
         "Uncategorized"
       ],
@@ -3456,7 +3456,7 @@
       "standard": false,
       "status": "no-index",
       "artifacts": [],
-      "last_updated": "2026-12-29T22:31:10Z",
+      "last_updated": "2026-12-30T17:38:05Z",
       "update_age": "Recent"
     },
     {
@@ -5368,7 +5368,7 @@
       "standard": false,
       "status": "no-release",
       "artifacts": [],
-      "last_updated": "2026-12-29T10:07:50Z",
+      "last_updated": "2026-12-30T20:55:20Z",
       "update_age": "Recent"
     },
     {
@@ -5868,7 +5868,7 @@
       "standard": false,
       "status": "no-index",
       "artifacts": [],
-      "last_updated": "2026-12-30T00:22:56Z",
+      "last_updated": "2026-12-31T02:51:57Z",
       "update_age": "Recent"
     },
     {
@@ -5971,7 +5971,7 @@
       "standard": false,
       "status": "no-index",
       "artifacts": [],
-      "last_updated": "2026-12-30T02:35:22Z",
+      "last_updated": "2026-12-30T13:13:27Z",
       "update_age": "Recent"
     },
     {
@@ -6715,7 +6715,7 @@
       "standard": false,
       "status": "no-index",
       "artifacts": [],
-      "last_updated": "2026-12-30T02:35:22Z",
+      "last_updated": "2026-12-30T11:46:49Z",
       "update_age": "Recent"
     },
     {
