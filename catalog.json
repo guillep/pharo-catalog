@@ -2208,7 +2208,7 @@
       "standard": false,
       "status": "no-index",
       "artifacts": [],
-      "last_updated": "2026-12-30T12:44:17Z",
+      "last_updated": "2026-12-31T14:33:20Z",
       "update_age": "Recent"
     },
     {
@@ -2748,7 +2748,7 @@
       "repository_url": "https://github.com/pharo-graphics/Miroplo",
       "project_url": "https://github.com/pharo-graphics/Miroplo",
       "organization": "pharo-graphics",
-      "stars": 0,
+      "stars": 1,
       "categories": [
         "Graphics & Visualization"
       ],
@@ -3439,7 +3439,7 @@
       "repository_url": "https://github.com/pharo-project/pharo",
       "project_url": "https://github.com/pharo-project/pharo",
       "organization": "pharo-project",
-      "stars": 1527,
+      "stars": 1528,
       "categories": [
         "Uncategorized"
       ],
@@ -3456,7 +3456,7 @@
       "standard": false,
       "status": "no-index",
       "artifacts": [],
-      "last_updated": "2026-12-30T17:38:05Z",
+      "last_updated": "2026-12-31T20:48:34Z",
       "update_age": "Recent"
     },
     {
@@ -3989,8 +3989,8 @@
       "standard": false,
       "status": "no-release",
       "artifacts": [],
-      "last_updated": "2026-04-04T08:36:46Z",
-      "update_age": "This year"
+      "last_updated": "2026-12-31T07:13:04Z",
+      "update_age": "Recent"
     },
     {
       "name": "pharo-huggingface",
@@ -5368,7 +5368,7 @@
       "standard": false,
       "status": "no-release",
       "artifacts": [],
-      "last_updated": "2026-12-30T20:55:20Z",
+      "last_updated": "2026-12-31T16:45:21Z",
       "update_age": "Recent"
     },
     {
@@ -5654,7 +5654,7 @@
       "repository_url": "https://github.com/SeasideSt/Seaside",
       "project_url": "https://github.com/SeasideSt/Seaside",
       "organization": "SeasideSt",
-      "stars": 569,
+      "stars": 570,
       "categories": [
         "Web"
       ],
@@ -5868,7 +5868,7 @@
       "standard": false,
       "status": "no-index",
       "artifacts": [],
-      "last_updated": "2026-12-31T02:51:57Z",
+      "last_updated": "2026-12-31T10:48:33Z",
       "update_age": "Recent"
     },
     {
@@ -6663,7 +6663,7 @@
       "status": "no-index",
       "artifacts": [],
       "last_updated": "2026-12-01T17:35:12Z",
-      "update_age": "Recent"
+      "update_age": "3 months"
     },
     {
       "name": "Topic-Rules",
