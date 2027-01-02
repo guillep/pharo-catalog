@@ -81,7 +81,7 @@
       "standard": false,
       "status": "no-index",
       "artifacts": [],
-      "last_updated": "2026-12-29T05:38:53Z",
+      "last_updated": "2027-01-02T00:21:43Z",
       "update_age": "Recent"
     },
     {
@@ -124,7 +124,7 @@
       "standard": false,
       "status": "no-index",
       "artifacts": [],
-      "last_updated": "2026-12-17T16:45:44Z",
+      "last_updated": "2027-01-02T00:04:15Z",
       "update_age": "Recent"
     },
     {
@@ -380,7 +380,7 @@
       "standard": false,
       "status": "no-index",
       "artifacts": [],
-      "last_updated": "2026-12-29T05:37:15Z",
+      "last_updated": "2027-01-02T00:26:15Z",
       "update_age": "Recent"
     },
     {
@@ -543,7 +543,7 @@
       "standard": false,
       "status": "no-index",
       "artifacts": [],
-      "last_updated": "2026-12-25T02:08:37Z",
+      "last_updated": "2027-01-01T16:56:17Z",
       "update_age": "Recent"
     },
     {
@@ -1857,7 +1857,7 @@
       "repository_url": "https://github.com/pharo-vcs/github-api",
       "project_url": "https://github.com/pharo-vcs/github-api",
       "organization": "pharo-vcs",
-      "stars": 9,
+      "stars": 10,
       "categories": [
         "Source Code & Version Control"
       ],
@@ -2195,7 +2195,7 @@
       "repository_url": "https://github.com/pharo-vcs/iceberg",
       "project_url": "https://github.com/pharo-vcs/iceberg",
       "organization": "pharo-vcs",
-      "stars": 142,
+      "stars": 143,
       "categories": [
         "Source Code & Version Control"
       ],
@@ -2208,7 +2208,7 @@
       "standard": false,
       "status": "no-index",
       "artifacts": [],
-      "last_updated": "2026-12-31T14:33:20Z",
+      "last_updated": "2027-01-02T03:49:30Z",
       "update_age": "Recent"
     },
     {
@@ -2937,7 +2937,7 @@
       "standard": false,
       "status": "no-index",
       "artifacts": [],
-      "last_updated": "2026-12-30T17:47:03Z",
+      "last_updated": "2027-01-02T03:44:36Z",
       "update_age": "Recent"
     },
     {
@@ -3294,8 +3294,8 @@
       "standard": false,
       "status": "no-index",
       "artifacts": [],
-      "last_updated": "2026-09-03T14:58:37Z",
-      "update_age": "This year"
+      "last_updated": "2027-01-01T15:43:09Z",
+      "update_age": "Recent"
     },
     {
       "name": "OSWinSubprocess",
@@ -3439,7 +3439,7 @@
       "repository_url": "https://github.com/pharo-project/pharo",
       "project_url": "https://github.com/pharo-project/pharo",
       "organization": "pharo-project",
-      "stars": 1528,
+      "stars": 1527,
       "categories": [
         "Uncategorized"
       ],
@@ -3456,7 +3456,7 @@
       "standard": false,
       "status": "no-index",
       "artifacts": [],
-      "last_updated": "2026-12-31T20:48:34Z",
+      "last_updated": "2027-01-02T03:48:18Z",
       "update_age": "Recent"
     },
     {
@@ -4784,7 +4784,7 @@
       "repository_url": "https://github.com/pharo-project/pharo-unicorn",
       "project_url": "https://github.com/pharo-project/pharo-unicorn",
       "organization": "pharo-project",
-      "stars": 15,
+      "stars": 16,
       "categories": [
         "Untagged"
       ],
@@ -5368,7 +5368,7 @@
       "standard": false,
       "status": "no-release",
       "artifacts": [],
-      "last_updated": "2026-12-31T16:45:21Z",
+      "last_updated": "2027-01-01T09:22:17Z",
       "update_age": "Recent"
     },
     {
@@ -5604,7 +5604,7 @@
       "standard": false,
       "status": "no-index",
       "artifacts": [],
-      "last_updated": "2026-12-12T11:38:48Z",
+      "last_updated": "2027-01-02T03:08:40Z",
       "update_age": "Recent"
     },
     {
@@ -5868,7 +5868,7 @@
       "standard": false,
       "status": "no-index",
       "artifacts": [],
-      "last_updated": "2026-12-31T10:48:33Z",
+      "last_updated": "2027-01-02T03:49:11Z",
       "update_age": "Recent"
     },
     {
@@ -5971,7 +5971,7 @@
       "standard": false,
       "status": "no-index",
       "artifacts": [],
-      "last_updated": "2026-12-30T13:13:27Z",
+      "last_updated": "2027-01-02T01:28:42Z",
       "update_age": "Recent"
     },
     {
@@ -6652,7 +6652,7 @@
       "repository_url": "https://github.com/pharo-vcs/tonel",
       "project_url": "https://github.com/pharo-vcs/tonel",
       "organization": "pharo-vcs",
-      "stars": 34,
+      "stars": 35,
       "categories": [
         "Source Code & Version Control"
       ],
@@ -6715,7 +6715,7 @@
       "standard": false,
       "status": "no-index",
       "artifacts": [],
-      "last_updated": "2026-12-30T11:46:49Z",
+      "last_updated": "2027-01-02T01:13:18Z",
       "update_age": "Recent"
     },
     {
